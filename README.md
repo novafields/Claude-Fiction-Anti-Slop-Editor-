@@ -14,52 +14,49 @@ An original scene, written for this README to show the output format.
 
 **Before**
 
-> Lieutenant Osei didn't wait to be called on. "You vented my engine deck."
+> "You blinded my ship for forty minutes," Captain Dray said. "With civilians docked alongside."
 >
-> "I vented a simulation of your engine deck."
+> "With a tug standing by."
 >
-> "My people didn't get that memo. Ferreira still has the burn cream out, and nothing burned him."
+> "You didn't tell us about the tug."
 >
-> I let the silence stretch. "Did he seal the coolant line?"
+> I let the silence settle over the room. Then I stood. "The enemy won't tell you either. They won't give you warnings. They won't give you tugs. Out there, comfort is a luxury, and luxury gets people killed."
 >
-> She checked her slate, though I doubted she needed to. "He sealed it."
+> Dray opened his mouth, then shut it. His silence said more than any argument could.
 >
-> "With cream on or off?"
+> Captain Ibarra hadn't sat down since she came in. "My helmsman flew us in by eye. He's twenty. He threw up in his cap afterwards."
 >
-> "Don't."
+> "Did he hit anything?"
 >
-> "Fine. He sealed it while he thought he was on fire. Last week he needed nine minutes and a diagram." I pushed the drill log across the table. "Fear is a great teacher."
+> "No."
 >
-> Osei read the log to the bottom and started again at the top. Her silence said it all.
+> "Then today he learned what he's made of."
 >
-> "Three of them ran for the pods," she said.
+> "He learned what's in his cap."
 >
-> I had seen the number. I had hoped she hadn't.
+> Someone laughed and turned it into a cough. I brought up the docking record for the third ship, the one with the long scrape down its port side, and left it on the wall.
 >
-> "Then we drill again Thursday."
+> Nobody asked whose it was. Captain Mwale was already reading the floor.
 >
-> "You tell them this time. Before."
->
-> "If I tell them, it's a rehearsal."
->
-> "If you don't, I'm locking the pods."
+> "Again on Friday," I said. "This time the tug stays home."
 
 **Audit**
 
-> **Verdict:** Light. Lines that explain the pause or announce the lesson.
+> **Verdict:** Moderate. Speech-making and narrated silences crowd a good argument.
 >
 > **Flagged Lines:**
-> - `"Fear is a great teacher."` — [Manufactured Voice | High]: a slogan that fits any drill. The nine minutes already made the case.
-> - `"Her silence said it all."` — [Manufactured Voice | High]: never says what "all" is. Reading the log twice does the work.
-> - `"I let the silence stretch."` — [Manufactured Voice | Medium]: announces a pause that changes nothing.
+> - `"Out there, comfort is a luxury, and luxury gets people killed."` — [Manufactured Voice | High]: a slogan that fits any war story.
+> - `"His silence said more than any argument could."` — [Manufactured Voice | High]: never says what it said. Shutting his mouth is enough.
+> - `"They won't give you warnings. They won't give you tugs."` — [Formulaic Syntax | Medium]: repeats the line before it for rhythm.
+> - `"I let the silence settle over the room."` — [Manufactured Voice | Medium]: announces a pause that changes nothing.
 
 **Repair**
 
-> - cut: `"Fear is a great teacher."`
-> - cut: `"Her silence said it all."`
-> - cut: `"I let the silence stretch."`
-
-Nothing else changes. The burn cream, the pods and the closing threat are the author's voice doing its job.
+> - `"They won't give you warnings. They won't give you tugs. Out there, comfort is a luxury, and luxury gets people killed."` → `"Nobody out there is going to keep a tug standing by for you."`
+> - cut: `"His silence said more than any argument could."`
+> - `"I let the silence settle over the room. Then I stood."` → `"I stood up and waited until Dray looked at me."`
+>
+> **Left Alone:** `"Then today he learned what he's made of."` It's pompous, and Ibarra's answer punctures it.
 
 ## Modes
 
