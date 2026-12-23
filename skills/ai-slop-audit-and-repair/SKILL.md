@@ -35,6 +35,21 @@ In Repair mode, diagnose first. If an audit of the same text already exists, rep
 
 Line-level reading works best on 1,500–2,500 words, roughly one scene. Above about 3,000 words, split at the scene breaks, audit each scene separately, then read the whole once for patterns between scenes. Report the results together. With no scene breaks, split at natural turns.
 
+## Counting Script
+
+When you can run code, and the text is a file or longer than about 1,000 words, don't count by eye. Save it as plain text, one file per chapter, and run this skill's script:
+
+`python3 scripts/measure.py chapter1.txt chapter2.txt`
+
+(The path is relative to this skill's folder.) Use its numbers for checks 5 and 6 and for the Cross-Chapter Audit.
+
+- Its pattern matches are candidates, not findings. Read each in context and apply the False-Positive Guards. Never flag a line only because the script matched it.
+- It misses most slop, so still read the whole text.
+- It counts only double-quoted dialogue.
+- Report the numbers that matter in plain words. Don't paste the raw report.
+
+Without code execution, count by hand and call the counts approximate.
+
 ---
 
 # PART 1 — DETECTION

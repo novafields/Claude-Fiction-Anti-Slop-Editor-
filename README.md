@@ -10,35 +10,56 @@ Most "humanizer" prompts swap one formula for another or sand the prose flat. Th
 
 ## Example
 
-This sample was written for the README to show the output format.
+An original scene, written for this README to show the output format.
 
 **Before**
 
-> Mara washed the two cups in the sink and left the envelope on the counter, propped against the kettle. The tap ran cold until seven, so she did the job badly. Her brother's handwriting leaned the wrong way, same as it had on every school book he ever lost. She dried her hands on her jeans, sat down, and got a thumbnail under the flap.
+> Lieutenant Osei didn't wait to be called on. "You vented my engine deck."
 >
-> Inside was a gas bill with her name on it, eleven months overdue, for a house she had never lived in. She read it twice, feeling the weight of it.
+> "I vented a simulation of your engine deck."
 >
-> "You absolute sod," she told the kettle.
+> "My people didn't get that memo. Ferreira still has the burn cream out, and nothing burned him."
 >
-> Then she went to find her coat. Some debts are never about money.
+> I let the silence stretch. "Did he seal the coolant line?"
+>
+> She checked her slate, though I doubted she needed to. "He sealed it."
+>
+> "With cream on or off?"
+>
+> "Don't."
+>
+> "Fine. He sealed it while he thought he was on fire. Last week he needed nine minutes and a diagram." I pushed the drill log across the table. "Fear is a great teacher."
+>
+> Osei read the log to the bottom and started again at the top. Her silence said it all.
+>
+> "Three of them ran for the pods," she said.
+>
+> I had seen the number. I had hoped she hadn't.
+>
+> "Then we drill again Thursday."
+>
+> "You tell them this time. Before."
+>
+> "If I tell them, it's a rehearsal."
+>
+> "If you don't, I'm locking the pods."
 
 **Audit**
 
-> **Verdict:** Light. Two lines explain a beat the scene has already landed.
+> **Verdict:** Light. Lines that explain the pause or announce the lesson.
 >
 > **Flagged Lines:**
-> - `"Some debts are never about money."` — [Manufactured Voice | High]: a portable moral that would fit any family story, placed after she has already acted.
-> - `"feeling the weight of it"` — [Formulaic Syntax | Medium]: reading the bill twice already shows this.
+> - `"Fear is a great teacher."` — [Manufactured Voice | High]: a slogan that fits any drill. The nine minutes already made the case.
+> - `"Her silence said it all."` — [Manufactured Voice | High]: never says what "all" is. Reading the log twice does the work.
+> - `"I let the silence stretch."` — [Manufactured Voice | Medium]: announces a pause that changes nothing.
 
 **Repair**
 
-> [...] She read it twice.
->
-> "You absolute sod," she told the kettle.
->
-> Then she went to find her coat.
+> - cut: `"Fear is a great teacher."`
+> - cut: `"Her silence said it all."`
+> - cut: `"I let the silence stretch."`
 
-Everything else stays as the author wrote it.
+Nothing else changes. The burn cream, the pods and the closing threat are the author's voice doing its job.
 
 ## Modes
 
@@ -64,6 +85,16 @@ Everything else stays as the author wrote it.
 - Clean prose, which it reports as clean
 
 Repairs try cutting first and rewriting last. They aim to stay within 10% of the original length, keep the author's vocabulary level, and add no new plot facts.
+
+## Counting script
+
+Language models are unreliable counters, so the skill includes [`measure.py`](skills/ai-slop-audit-and-repair/scripts/measure.py). It reports sentence and speech lengths, scene endings, repeated phrases and lines worth a second look. Claude runs it when it can execute code. You can also run it yourself (Python 3, nothing to install):
+
+```bash
+python3 skills/ai-slop-audit-and-repair/scripts/measure.py chapter1.txt chapter2.txt
+```
+
+It only finds candidates. It does not judge them, and it does not detect AI.
 
 ## Install
 
@@ -104,7 +135,7 @@ It works best on one scene at a time, roughly 1,500 to 2,500 words.
 ## Repository layout
 
 ```text
-skills/ai-slop-audit-and-repair/           the skill (SKILL.md and icon)
+skills/ai-slop-audit-and-repair/           the skill (instructions, script, icon)
 dist/ai-slop-audit-and-repair.zip          the same skill, packaged for upload
 ```
 
